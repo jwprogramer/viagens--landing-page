@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ViajaJá — Descubra o Mundo</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap"
+    />
+  </head>
+  <body>
+    <header id="topo">
+      <nav class="navbar">
+        <a class="nav-logo" href="#topo">ViajaJá ✈</a>
+        <ul class="nav-links">
+          <li><a href="#topo">Home</a></li>
+          <li><a href="#minha-viagem">Minha Viagem</a></li>
+          <li><a href="#nos-encontre">Nos Encontre</a></li>
+          <li><a href="#conselhos">Conselhos</a></li>
+          <li><a class="nav-cta" href="#nos-encontre">Quero Viajar</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="banner" aria-label="Banner principal cidade da Europa">
+        <div class="banner-overlay">
+          <h1 class="banner-titulo">Descubra a Europa</h1>
+          <p class="banner-subtitulo">
+            Cidades encantadoras, histórias que o tempo não apagou.
+          </p>
+          <a class="banner-btn" href="#minha-viagem">Explore agora</a>
+        </div>
+      </section>
+      <section id="minha-viagem" class="secao secao--clara">
+        <div class="container">
+          <h2 class="secao-titulo">Minha Viagem</h2>
+          <p class="secao-desc">
+            Planeje cada detalhe da sua aventura com nossas rotas exclusivas por
+            cidades históricas, praias escondidas e montanhas deslumbrantes da
+            Europa.
+          </p>
+          <div class="cards">
+            <article class="card">
+              <div
+                class="card-img"
+                style="background-image: url('./assets/images/cidadeEuropaRua.jpg');"
+                role="img"
+                aria-label="Vista panorâmica de Paris na França"
+              ></div>
+              <div class="card-corpo">
+                <h3>Paris, França</h3>
+                <p>
+                  A cidade da luz espera por você. Da Torre Eiffel às ruas de
+                  Montmartre, cada esquina guarda uma surpresa inesquecível.
+                </p>
+                <a class="card-link" href="#nos-encontre">Saiba mais →</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <div
+                class="card-img"
+                style="background-image: url('./assets/images/pontosTuristicosEuropa.jpg');"
+                role="img"
+                aria-label="Canais e gôndolas de Veneza na Itália"
+              ></div>
+              <div class="card-corpo">
+                <h3>Veneza, Itália</h3>
+                <p>
+                  Navegue pelos canais históricos numa gôndola e se perca pelos
+                  becos mágicos desta cidade única no mundo.
+                </p>
+                <a class="card-link" href="#nos-encontre">Saiba mais →</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <div
+                class="card-img"
+                style="background-image: url('./assets/images/vilaGrecia.png');"
+                role="img"
+                aria-label="Vilarejo colorido na costa da Grécia"
+              ></div>
+              <div class="card-corpo">
+                <h3>Santorini, Grécia</h3>
+                <p>
+                  Casas brancas, cúpulas azuis e o pôr do sol mais belo do
+                  Mediterrâneo. Santorini é um sonho que virou destino.
+                </p>
+                <a class="card-link" href="#nos-encontre">Saiba mais →</a>
+              </div>
+            </article>
+
+          </div>
+          <div class="voltar-topo">
+            <a href="#topo" aria-label="Voltar ao topo da página">↑ Voltar ao topo</a>
+          </div>
+        </div>
+      </section>
+      <section id="nos-encontre" class="secao secao--escura">
+        <div class="container">
+          <h2 class="secao-titulo">Nos Encontre</h2>
+          <p class="secao-desc">
+            Entre em contato com nossa equipe de especialistas em viagens. Estamos
+            prontos para montar o roteiro perfeito para você.
+          </p>
+
+          <div class="contato-grid">
+
+            <aside class="contato-info">
+              <h3>Fale Conosco</h3>
+              <ul class="contato-lista">
+                <li>📍 Rua das Oliveiras, 00 — Lisboa, Portugal</li>
+                <li>📞 +000 00 000-0000</li>
+                <li>📧 ola@viajaja.com</li>
+                <li>🕐 Seg–Sex, 9h às 18h</li>
+              </ul>
+              <div class="redes">
+                <a href="#nos-encontre" aria-label="Instagram">Instagram</a>
+                <a href="#nos-encontre" aria-label="Facebook">Facebook</a>
+                <a href="#nos-encontre" aria-label="WhatsApp">WhatsApp</a>
+              </div>
+            </aside>
+
+            <div class="contato-form">
+              <form action="#" method="post" aria-label="Formulário de contato">
+                <div class="form-grupo">
+                  <label for="nome">Seu nome</label>
+                  <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    placeholder="Ex: Maria Silva"
+                    required
+                  />
+                </div>
+                <div class="form-grupo">
+                  <label for="email">Seu e-mail</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Ex: maria@email.com"
+                    required
+                  />
+                </div>
+                <div class="form-grupo">
+                  <label for="destino">Destino dos sonhos</label>
+                  <input
+                    type="text"
+                    id="destino"
+                    name="destino"
+                    placeholder="Ex: Toscana, Itália"
+                  />
+                </div>
+                <div class="form-grupo">
+                  <label for="mensagem">Mensagem</label>
+                  <textarea
+                    id="mensagem"
+                    name="mensagem"
+                    rows="4"
+                    placeholder="Conte-nos sobre a viagem dos seus sonhos..."
+                  ></textarea>
+                </div>
+                <button type="submit" class="form-btn">Enviar mensagem</button>
+              </form>
+            </div>
+
+          </div>
+          <div class="voltar-topo">
+            <a href="#topo" aria-label="Voltar ao topo da página">↑ Voltar ao topo</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="conselhos" class="secao secao--clara">
+        <div class="container">
+          <h2 class="secao-titulo">Conselhos</h2>
+          <p class="secao-desc">
+            Dicas essenciais para quem quer viajar melhor, gastar menos e
+            aproveitar cada segundo longe de casa.
+          </p>
+
+          <div class="dicas-grid">
+
+            <article class="dica">
+              <span class="dica-icone" aria-hidden="true">🗓️</span>
+              <h3>Planeje com antecedência</h3>
+              <p>
+                Reserve voos e hotéis com pelo menos 3 meses de antecedência.
+                Você encontra tarifas até 40% mais baratas e garante os melhores
+                quartos com vista.
+              </p>
+            </article>
+
+            <article class="dica">
+              <span class="dica-icone" aria-hidden="true">💰</span>
+              <h3>Controle seu orçamento</h3>
+              <p>
+                Separe um fundo de emergência equivalente a 20% do valor total da
+                viagem. Imprevistos acontecem — o importante é estar preparado sem
+                estresse.
+              </p>
+            </article>
+
+            <article class="dica">
+              <span class="dica-icone" aria-hidden="true">🧳</span>
+              <h3>Mala leve, viagem feliz</h3>
+              <p>
+                Leve apenas o essencial. Uma mala de mão bem organizada permite
+                transitar entre cidades com agilidade e evita taxas de bagagem
+                nos voos de baixo custo europeus.
+              </p>
+            </article>
+
+            <article class="dica">
+              <span class="dica-icone" aria-hidden="true">🗺️</span>
+              <h3>Explore como local</h3>
+              <p>
+                Baixe mapas offline, use transporte público e converse com os
+                moradores. As melhores experiências de viagem raramente aparecem
+                nos guias turísticos.
+              </p>
+            </article>
+
+            <article class="dica">
+              <span class="dica-icone" aria-hidden="true">📷</span>
+              <h3>Registre cada momento</h3>
+              <p>
+                Fotografe, escreva um diário, colete ingressos e menus. Essas
+                recordações têm mais valor do que qualquer souvenir comprado em
+                loja.
+              </p>
+            </article>
+
+            <article class="dica">
+              <span class="dica-icone" aria-hidden="true">🌍</span>
+              <h3>Respeite a cultura local</h3>
+              <p>
+                Pesquise costumes, vestuário adequado para locais sagrados e
+                palavras básicas no idioma local. Um simples "obrigado" no idioma
+                nativo abre muitas portas.
+              </p>
+            </article>
+
+          </div>
+          <div class="voltar-topo">
+            <a href="#topo" aria-label="Voltar ao topo da página">↑ Voltar ao topo</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="rodape">
+      <div class="container rodape-grid">
+        <div>
+          <p class="rodape-marca">ViajaJá ✈</p>
+          <p>Transformando destinos em memórias.</p>
+        </div>
+        <nav aria-label="Links do rodapé">
+          <ul class="rodape-links">
+            <li><a href="#topo">Home</a></li>
+            <li><a href="#minha-viagem">Minha Viagem</a></li>
+            <li><a href="#nos-encontre">Nos Encontre</a></li>
+            <li><a href="#conselhos">Conselhos</a></li>
+          </ul>
+        </nav>
+        <div>
+          <p>© 2026 ViajaJá. Todos os direitos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+  </body>
+</html>
